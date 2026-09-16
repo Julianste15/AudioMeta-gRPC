@@ -1,5 +1,13 @@
 # AudioMeta-gRPC 🎵
 
+> Servicio ligero de metadatos de audio con gRPC en Go: búsqueda por título sobre HTTP/2.
+
+**🇪🇸 Español:** Cliente y servidor en Go comunicados por gRPC (HTTP/2, Protocol Buffers, puerto 50053) que permiten buscar la información de una pista de audio (título, duración, tipo, disponibilidad) simplemente con su nombre. Desarrollado para la asignatura de Sistemas Distribuidos.
+
+**🇺🇸 English:** A lightweight Go client–server pair communicating over gRPC (HTTP/2, Protocol Buffers, port 50053) to look up audio-track metadata (title, duration, type, availability) by title alone. Built for the Distributed Systems course.
+
+---
+
 Este proyecto es un servicio de consulta de metadatos de audio basado en el protocolo **gRPC**. Permite a los clientes buscar información detallada sobre pistas de audio (título, duración, tipo, disponibilidad) enviando simplemente el título de la canción.
 
 ## 🚀 Características
